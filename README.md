@@ -2,7 +2,7 @@
 
 > **Long-horizon climate emulation for Lorenz-96 macro variables using learned stochastic parameterization**
 
-This repository documents my solution for the **Beginner's Hypothesis 2026** intra-college competition, achieving **4th place**. The challenge: generate 5,000 autoregressive climate steps that preserve correct long-term statistics despite chaotic dynamics that make trajectory prediction impossible.
+This repository documents my solution for the **Beginner's Hypothesis 2026**. The challenge: generate 5,000 autoregressive climate steps that preserve correct long-term statistics despite chaotic dynamics that make trajectory prediction impossible.
 
 ---
 
